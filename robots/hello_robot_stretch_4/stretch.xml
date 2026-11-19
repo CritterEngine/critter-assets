@@ -148,6 +148,72 @@
     <mesh file="wheel_1_link.STL" name="wheel_1_link" />
     <mesh file="wheel_0_link.STL" name="wheel_0_link" />
     <mesh file="docking_contact_link.STL" name="docking_contact_link" />
+    <mesh name="gripper_finger_left_piece_00" file="gripper_finger_left_piece_00.STL" />
+    <mesh name="gripper_finger_left_piece_01" file="gripper_finger_left_piece_01.STL" />
+    <mesh name="gripper_finger_left_piece_02" file="gripper_finger_left_piece_02.STL" />
+    <mesh name="gripper_finger_left_piece_03" file="gripper_finger_left_piece_03.STL" />
+    <mesh name="gripper_finger_left_piece_04" file="gripper_finger_left_piece_04.STL" />
+    <mesh name="gripper_finger_left_piece_05" file="gripper_finger_left_piece_05.STL" />
+    <mesh name="gripper_finger_left_piece_06" file="gripper_finger_left_piece_06.STL" />
+    <mesh name="gripper_finger_left_piece_07" file="gripper_finger_left_piece_07.STL" />
+    <mesh name="gripper_finger_left_piece_08" file="gripper_finger_left_piece_08.STL" />
+    <mesh name="gripper_finger_left_piece_09" file="gripper_finger_left_piece_09.STL" />
+    <mesh name="gripper_finger_left_piece_10" file="gripper_finger_left_piece_10.STL" />
+    <mesh name="gripper_finger_left_piece_11" file="gripper_finger_left_piece_11.STL" />
+    <mesh name="gripper_finger_left_piece_12" file="gripper_finger_left_piece_12.STL" />
+    <mesh name="gripper_finger_left_piece_13" file="gripper_finger_left_piece_13.STL" />
+    <mesh name="gripper_finger_left_piece_14" file="gripper_finger_left_piece_14.STL" />
+    <mesh name="gripper_finger_left_piece_15" file="gripper_finger_left_piece_15.STL" />
+    <mesh name="gripper_finger_left_piece_16" file="gripper_finger_left_piece_16.STL" />
+    <mesh name="gripper_finger_left_piece_17" file="gripper_finger_left_piece_17.STL" />
+    <mesh name="gripper_finger_left_piece_18" file="gripper_finger_left_piece_18.STL" />
+    <mesh name="gripper_finger_left_piece_19" file="gripper_finger_left_piece_19.STL" />
+    <mesh name="gripper_finger_left_piece_20" file="gripper_finger_left_piece_20.STL" />
+    <mesh name="gripper_finger_left_piece_21" file="gripper_finger_left_piece_21.STL" />
+    <mesh name="gripper_finger_left_piece_22" file="gripper_finger_left_piece_22.STL" />
+    <mesh name="gripper_finger_left_piece_23" file="gripper_finger_left_piece_23.STL" />
+    <mesh name="gripper_finger_left_piece_24" file="gripper_finger_left_piece_24.STL" />
+    <mesh name="gripper_finger_left_piece_25" file="gripper_finger_left_piece_25.STL" />
+    <mesh name="gripper_finger_left_piece_26" file="gripper_finger_left_piece_26.STL" />
+    <mesh name="gripper_finger_left_piece_27" file="gripper_finger_left_piece_27.STL" />
+    <mesh name="gripper_finger_left_piece_28" file="gripper_finger_left_piece_28.STL" />
+    <mesh name="gripper_finger_left_piece_29" file="gripper_finger_left_piece_29.STL" />
+    <mesh name="gripper_finger_left_piece_30" file="gripper_finger_left_piece_30.STL" />
+    <mesh name="gripper_fingertip_left_pad" file="gripper_fingertip_left_pad.STL" />
+    <mesh name="gripper_fingertip_left_mount" file="gripper_fingertip_left_mount.STL" />
+    <mesh name="gripper_finger_right_piece_00" file="gripper_finger_right_piece_00.STL" />
+    <mesh name="gripper_finger_right_piece_01" file="gripper_finger_right_piece_01.STL" />
+    <mesh name="gripper_finger_right_piece_02" file="gripper_finger_right_piece_02.STL" />
+    <mesh name="gripper_finger_right_piece_03" file="gripper_finger_right_piece_03.STL" />
+    <mesh name="gripper_finger_right_piece_04" file="gripper_finger_right_piece_04.STL" />
+    <mesh name="gripper_finger_right_piece_05" file="gripper_finger_right_piece_05.STL" />
+    <mesh name="gripper_finger_right_piece_06" file="gripper_finger_right_piece_06.STL" />
+    <mesh name="gripper_finger_right_piece_07" file="gripper_finger_right_piece_07.STL" />
+    <mesh name="gripper_finger_right_piece_08" file="gripper_finger_right_piece_08.STL" />
+    <mesh name="gripper_finger_right_piece_09" file="gripper_finger_right_piece_09.STL" />
+    <mesh name="gripper_finger_right_piece_10" file="gripper_finger_right_piece_10.STL" />
+    <mesh name="gripper_finger_right_piece_11" file="gripper_finger_right_piece_11.STL" />
+    <mesh name="gripper_finger_right_piece_12" file="gripper_finger_right_piece_12.STL" />
+    <mesh name="gripper_finger_right_piece_13" file="gripper_finger_right_piece_13.STL" />
+    <mesh name="gripper_finger_right_piece_14" file="gripper_finger_right_piece_14.STL" />
+    <mesh name="gripper_finger_right_piece_15" file="gripper_finger_right_piece_15.STL" />
+    <mesh name="gripper_finger_right_piece_16" file="gripper_finger_right_piece_16.STL" />
+    <mesh name="gripper_finger_right_piece_17" file="gripper_finger_right_piece_17.STL" />
+    <mesh name="gripper_finger_right_piece_18" file="gripper_finger_right_piece_18.STL" />
+    <mesh name="gripper_finger_right_piece_19" file="gripper_finger_right_piece_19.STL" />
+    <mesh name="gripper_finger_right_piece_20" file="gripper_finger_right_piece_20.STL" />
+    <mesh name="gripper_finger_right_piece_21" file="gripper_finger_right_piece_21.STL" />
+    <mesh name="gripper_finger_right_piece_22" file="gripper_finger_right_piece_22.STL" />
+    <mesh name="gripper_finger_right_piece_23" file="gripper_finger_right_piece_23.STL" />
+    <mesh name="gripper_finger_right_piece_24" file="gripper_finger_right_piece_24.STL" />
+    <mesh name="gripper_finger_right_piece_25" file="gripper_finger_right_piece_25.STL" />
+    <mesh name="gripper_finger_right_piece_26" file="gripper_finger_right_piece_26.STL" />
+    <mesh name="gripper_finger_right_piece_27" file="gripper_finger_right_piece_27.STL" />
+    <mesh name="gripper_finger_right_piece_28" file="gripper_finger_right_piece_28.STL" />
+    <mesh name="gripper_finger_right_piece_29" file="gripper_finger_right_piece_29.STL" />
+    <mesh name="gripper_finger_right_piece_30" file="gripper_finger_right_piece_30.STL" />
+    <mesh name="gripper_fingertip_right_pad" file="gripper_fingertip_right_pad.STL" />
+    <mesh name="gripper_fingertip_right_mount" file="gripper_fingertip_right_mount.STL" />
   </asset>
   <worldbody>
     <body name="stretch4" pos="0.00000000 0.00000000 0.05650000" quat="1 0 0 0">
@@ -282,13 +348,44 @@
                                   <body name="gripper_slider_link" pos="0 0 0" gravcomp="1">
                                     <geom type="box" size=".03 .005 .005" mass=".05" class="visualgeom" rgba="0 0 0 0" />
                                     <body name="gripper_finger_right_link" pos="0.0377995041255281 -0.0221213818384166 0" quat="1.6155445744325867e-15 1.0 0.0 0.0" gravcomp="1">
-                                      <joint axis="0 0 1" class="gripper_right_finger" name="gripper_finger_right_joint" range="0 0.5" ref="0.0" type="hinge" />
+                                      <joint axis="0 0 1" class="gripper_right_finger" name="gripper_finger_right_joint" range="0 0.5" ref="0.0" type="hinge"  damping="0.2" />
                                       <inertial diaginertia="7.66306924012396e-06 5.78135538944762e-05 6.4920084445599e-05" mass="0.0196451967584486" pos="0.102874799750023 -0.019736351771456 3.17208639429561E-06" quat="1.0 0.0 0.0 0.0" />
-                                      <geom class="rubber" mesh="gripper_finger_right_collision_link" name="gripper_finger_right_link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_00_collision" mesh="gripper_finger_right_piece_00" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_01_collision" mesh="gripper_finger_right_piece_01" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_02_collision" mesh="gripper_finger_right_piece_02" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_03_collision" mesh="gripper_finger_right_piece_03" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_04_collision" mesh="gripper_finger_right_piece_04" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_05_collision" mesh="gripper_finger_right_piece_05" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_06_collision" mesh="gripper_finger_right_piece_06" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_07_collision" mesh="gripper_finger_right_piece_07" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_08_collision" mesh="gripper_finger_right_piece_08" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_09_collision" mesh="gripper_finger_right_piece_09" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_10_collision" mesh="gripper_finger_right_piece_10" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_11_collision" mesh="gripper_finger_right_piece_11" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_12_collision" mesh="gripper_finger_right_piece_12" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_13_collision" mesh="gripper_finger_right_piece_13" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_14_collision" mesh="gripper_finger_right_piece_14" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_15_collision" mesh="gripper_finger_right_piece_15" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_16_collision" mesh="gripper_finger_right_piece_16" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_17_collision" mesh="gripper_finger_right_piece_17" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_18_collision" mesh="gripper_finger_right_piece_18" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_19_collision" mesh="gripper_finger_right_piece_19" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_20_collision" mesh="gripper_finger_right_piece_20" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_21_collision" mesh="gripper_finger_right_piece_21" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_22_collision" mesh="gripper_finger_right_piece_22" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_23_collision" mesh="gripper_finger_right_piece_23" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_24_collision" mesh="gripper_finger_right_piece_24" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_25_collision" mesh="gripper_finger_right_piece_25" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_26_collision" mesh="gripper_finger_right_piece_26" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_27_collision" mesh="gripper_finger_right_piece_27" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_28_collision" mesh="gripper_finger_right_piece_28" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_29_collision" mesh="gripper_finger_right_piece_29" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_right_piece_30_collision" mesh="gripper_finger_right_piece_30" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
                                       <geom class="visualgeom" mesh="gripper_finger_right_link" name="gripper_finger_right_link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" density="0" group="1" material="plastic" />
                                       <body name="gripper_fingertip_right_link" pos="0.191008332164326 -0.0221679999883885 0" quat="1.2902312652061124e-15 0.798635510047297 -0.6018150231520427 -9.722589954653042e-16" gravcomp="1">
                                         <inertial diaginertia="2.74950777582773e-06 1.01134769547383e-06 2.1590127143644e-06" mass="0.0155505328279169" pos="0.000475558534248993 0.00831957442804077 -0.000277041398299914" quat="1.0 0.0 0.0 0.0" />
-                                        <geom class="rubber" mesh="gripper_fingertip_right_collision_link" name="gripper_fingertip_right_link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" />
+                                        <geom type="mesh" name="gripper_fingertip_right_pad_collision" mesh="gripper_fingertip_right_pad" group="3" mass="0" contype="1" conaffinity="1" friction="2 0.035 0.0001" condim="4" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                        <geom type="mesh" name="gripper_fingertip_right_mount_collision" mesh="gripper_fingertip_right_mount" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
                                         <geom class="visualgeom" mesh="gripper_fingertip_right_link" name="gripper_fingertip_right_link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" density="0" group="1" material="dark" />
                                         <body name="aruco_fingertip_right_link" pos="-0.00441710992520835 0.0320457043432331 0" quat="0.263911150603878 0.21755156406573753 0.597718009837648 0.7250899270264412">
                                           <inertial diaginertia="3.33209068564967e-09 3.32883778612983e-09 6.65796010218536e-09" mass="0.000123521493853864" pos="-3.30439794460347E-06 -9.90743941896299E-06 -0.000211787813162015" quat="1.0 0.0 0.0 0.0" />
@@ -300,13 +397,44 @@
                                       </body>
                                     </body>
                                     <body name="gripper_finger_left_link" pos="0.0378 0.022121 0" quat="1.0 0.0 0.0 0.0" gravcomp="1">
-                                      <joint axis="0 0 1" class="gripper_left_finger" name="gripper_finger_left_joint" range="0 0.5" ref="0.0" type="hinge" />
+                                      <joint axis="0 0 1" class="gripper_left_finger" name="gripper_finger_left_joint" range="0 0.5" ref="0.0" type="hinge"  damping="0.2" />
                                       <inertial diaginertia="7.6629786672863e-06 5.78117539744567e-05 6.49181938548344e-05" mass="0.0196452088457426" pos="0.102874202935414 -0.0197363612660075 3.17208444257557E-06" quat="1.0 0.0 0.0 0.0" />
-                                      <geom class="rubber" mesh="gripper_finger_left_collision_link" name="gripper_finger_left_link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_00_collision" mesh="gripper_finger_left_piece_00" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_01_collision" mesh="gripper_finger_left_piece_01" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_02_collision" mesh="gripper_finger_left_piece_02" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_03_collision" mesh="gripper_finger_left_piece_03" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_04_collision" mesh="gripper_finger_left_piece_04" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_05_collision" mesh="gripper_finger_left_piece_05" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_06_collision" mesh="gripper_finger_left_piece_06" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_07_collision" mesh="gripper_finger_left_piece_07" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_08_collision" mesh="gripper_finger_left_piece_08" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_09_collision" mesh="gripper_finger_left_piece_09" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_10_collision" mesh="gripper_finger_left_piece_10" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_11_collision" mesh="gripper_finger_left_piece_11" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_12_collision" mesh="gripper_finger_left_piece_12" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_13_collision" mesh="gripper_finger_left_piece_13" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_14_collision" mesh="gripper_finger_left_piece_14" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_15_collision" mesh="gripper_finger_left_piece_15" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_16_collision" mesh="gripper_finger_left_piece_16" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_17_collision" mesh="gripper_finger_left_piece_17" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_18_collision" mesh="gripper_finger_left_piece_18" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_19_collision" mesh="gripper_finger_left_piece_19" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_20_collision" mesh="gripper_finger_left_piece_20" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_21_collision" mesh="gripper_finger_left_piece_21" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_22_collision" mesh="gripper_finger_left_piece_22" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_23_collision" mesh="gripper_finger_left_piece_23" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_24_collision" mesh="gripper_finger_left_piece_24" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_25_collision" mesh="gripper_finger_left_piece_25" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_26_collision" mesh="gripper_finger_left_piece_26" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_27_collision" mesh="gripper_finger_left_piece_27" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_28_collision" mesh="gripper_finger_left_piece_28" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_29_collision" mesh="gripper_finger_left_piece_29" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                      <geom type="mesh" name="gripper_finger_left_piece_30_collision" mesh="gripper_finger_left_piece_30" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
                                       <geom class="visualgeom" mesh="gripper_finger_left_link" name="gripper_finger_left_link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" density="0" group="1" material="plastic" />
                                       <body name="gripper_fingertip_left_link" pos="0.191008332164325 -0.0221679999883927 0" quat="0.7986355100472909 0.0 0.0 -0.6018150231520508" gravcomp="1">
                                         <inertial diaginertia="2.74950563756043e-06 1.01134446589953e-06 2.15901353046032e-06" mass="0.0155504911063414" pos="0.000475578204913674 -0.00831953155927476 -0.000277172441870529" quat="1.0 0.0 0.0 0.0" />
-                                        <geom class="rubber" mesh="gripper_fingertip_left_collision_link" name="gripper_fingertip_left_link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" />
+                                        <geom type="mesh" name="gripper_fingertip_left_pad_collision" mesh="gripper_fingertip_left_pad" group="3" mass="0" contype="1" conaffinity="1" friction="2 0.035 0.0001" condim="4" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
+                                        <geom type="mesh" name="gripper_fingertip_left_mount_collision" mesh="gripper_fingertip_left_mount" group="3" mass="0" contype="1" conaffinity="1" friction="0.2 0.001 0.0001" condim="3" priority="2" solref="0.005 1" solimp="0.9 0.95 0.001 0.5 2" class="collision" />
                                         <geom class="visualgeom" mesh="gripper_fingertip_left_link" name="gripper_fingertip_left_link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" density="0" group="1" material="dark" />
                                         <body name="aruco_fingertip_left_link" pos="-0.00441710992520833 -0.0320457043432331 0" quat="0.7250899270264408 0.5977180098376478 0.21755156406573833 0.263911150603879">
                                           <inertial diaginertia="3.33209068564965e-09 3.32883778612979e-09 6.6579601021853e-09" mass="0.000123521493853863" pos="-3.30439794460347E-06 -9.90743941898381E-06 -0.000211787813162015" quat="1.0 0.0 0.0 0.0" />
@@ -455,8 +583,8 @@
     <position name="wrist_yaw" joint="wrist_yaw_joint" class="wrist_yaw_stretch4" ctrlrange="-1.135 4.276" ctrllimited="true" />
     <position name="wrist_pitch" joint="wrist_pitch_joint" class="wrist_pitch_stretch4" ctrlrange="-1.135 4.276" ctrllimited="true" />
     <position name="wrist_roll" joint="wrist_roll_joint" class="wrist_roll_stretch4" ctrlrange="-4.276 1.135" ctrllimited="true" />
-    <position name="gripper_right_finger" joint="gripper_finger_right_joint" class="gripper_right_finger" ctrlrange="0 0.5" ctrllimited="true" />
-    <position name="gripper_left_finger" joint="gripper_finger_left_joint" class="gripper_left_finger" ctrlrange="0 0.5" ctrllimited="true" />
+    <position name="gripper_right_finger" joint="gripper_finger_right_joint" class="gripper_right_finger" ctrlrange="0 0.5" ctrllimited="true"  forcerange="-2 2"  forcelimited="true"  kp="50"  kv="2" />
+    <position name="gripper_left_finger" joint="gripper_finger_left_joint" class="gripper_left_finger" ctrlrange="0 0.5" ctrllimited="true"  forcerange="-2 2"  forcelimited="true"  kp="50"  kv="2" />
   </actuator>
   <sensor>
     <gyro name="base_gyro" site="imu" />
