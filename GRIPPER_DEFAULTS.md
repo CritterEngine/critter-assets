@@ -40,7 +40,7 @@ For ALOHA, each hand needs its own selectable marker; a single marker cannot rep
 | [hello_robot_stretch/stretch.xml](robots/hello_robot_stretch/stretch.xml) | 1 | **Missing** | Authored control endpoints; live grasp success not verified. |
 | [agilex_piper/piper.xml](robots/agilex_piper/piper.xml) | 1 | **Missing** | Authored control endpoints; live grasp success not verified. |
 | [arx_l5/arx_l5.xml](robots/arx_l5/arx_l5.xml) | 1 | **Missing** | Authored control endpoints; live grasp success not verified. |
-| [i2rt_yam/yam.xml](robots/i2rt_yam/yam.xml) | 1 | **Missing** | Positive slide moves the two jaws inward; use the physical joint limit for closing. |
+| [i2rt_yam/yam.xml](robots/i2rt_yam/yam.xml) | 1 | **Missing** | Use grasp_site for pickup. Positive slide opens the pads to about 75 mm. The palm origin tcp_site is a tool frame. |
 | [trossen_vx300s/vx300s.xml](robots/trossen_vx300s/vx300s.xml) | 1 | **Missing** | Authored control endpoints; live grasp success not verified. |
 | [trossen_wx250s/wx250s.xml](robots/trossen_wx250s/wx250s.xml) | 1 | Present | Authored control endpoints; live grasp success not verified. |
 | [low_cost_robot_arm/low_cost_robot_arm.xml](robots/low_cost_robot_arm/low_cost_robot_arm.xml) | 1 | **Missing** | Authored control endpoints; live grasp success not verified. |
@@ -144,7 +144,7 @@ These are open/close commands, not a guarantee of contact or force closure.
 
 | Actuator | Open | Closed |
 |---|---:|---:|
-| `gripper` | 0 | 0.037524 |
+| `gripper` | 0.037524 | 0 |
 
 ### trossen_vx300s/vx300s.xml
 
