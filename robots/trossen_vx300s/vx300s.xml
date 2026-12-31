@@ -67,7 +67,7 @@
       <default class="collision">
         <geom group="3" type="mesh"/>
         <default class="finger_collision">
-          <geom condim="4" solimp="2 1 0.01" solref="0.01 1" friction="1 0.005 0.0001"/>
+          <geom condim="4" solref="0.01 1" friction="1 0.005 0.0001"/>
         </default>
       </default>
     </default>
@@ -124,10 +124,10 @@
                     <geom pos="-0.0685 0 0" quat="1 0 0 1" class="visual" mesh="vx300s_8_gripper_prop"/>
                     <geom pos="-0.0685 0 0" quat="1 0 0 1" class="collision" mesh="vx300s_8_gripper_prop"/>
                   </body>
-                  <body name="left_finger_link" pos="0.0687 0 0">
+                  <body name="left_finger_link" pos="0.0687 0.024 0">
                     <inertial pos="0.017344 -0.0060692 0" quat="0.449364 0.449364 -0.54596 -0.54596" mass="0.034796"
                       diaginertia="2.48003e-05 1.417e-05 1.20797e-05"/>
-                    <joint name="left_finger" class="left_finger"/>
+                    <joint name="left_finger" ref="0.024" class="left_finger"/>
                     <geom pos="-0.0404 -0.0575 0" quat="-1 1 -1 1" class="visual" mesh="vx300s_10_gripper_finger"/>
                     <geom class="finger_collision" type="box" name="left_finger_pad_0" size="0.01405 0.01405 0.001"
                       pos="0.0478 -0.0125 0.0106" quat="0.65 0.65 -0.27 0.27"/>
@@ -148,10 +148,10 @@
                     <geom class="finger_collision" type="box" name="left_finger_pad_8" size="0.015 0.0105 0.001"
                       pos="0.0128 -0.0125 -0.02" quat="1 1 0 0"/>
                   </body>
-                  <body name="right_finger_link" pos="0.0687 0 0">
+                  <body name="right_finger_link" pos="0.0687 -0.024 0">
                     <inertial pos="0.017344 0.0060692 0" quat="0.44937 -0.44937 0.545955 -0.545955" mass="0.034796"
                       diaginertia="2.48002e-05 1.417e-05 1.20798e-05"/>
-                    <joint name="right_finger" class="right_finger"/>
+                    <joint name="right_finger" ref="-0.024" class="right_finger"/>
                     <geom pos="-0.0404 0.0575 0" quat="1 1 1 1" class="visual" mesh="vx300s_10_gripper_finger"/>
                     <geom class="finger_collision" type="box" name="right_finger_pad_0" size="0.01405 0.01405 0.001"
                       pos="0.0478 0.0125 0.0106" quat="0.65 0.65 -0.27 0.27"/>
