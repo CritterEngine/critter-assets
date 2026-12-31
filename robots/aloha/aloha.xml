@@ -107,16 +107,16 @@
         <joint name="left/waist" class="waist"/>
         <geom pos="0 0 -0.003" quat="1 0 0 1" class="visual" mesh="vx300s_2_shoulder"/>
         <geom pos="0 0 -0.003" quat="1 0 0 1" mesh="vx300s_2_shoulder" class="collision"/>
-        <body name="left/upper_arm_link" pos="0 0 0.04805">
+        <body name="left/upper_arm_link" pos="0 0 0.04805" quat="0.886994922779284 0 -0.461779175541483 0">
           <inertial pos="0.0206949 4e-10 0.226459" quat="0 0.0728458 0 0.997343" mass="0.792592"
             diaginertia="0.00911338 0.008925 0.000759317"/>
-          <joint name="left/shoulder" class="shoulder"/>
+          <joint name="left/shoulder" ref="-0.96" class="shoulder"/>
           <geom quat="1 0 0 1" class="visual" mesh="vx300s_3_upper_arm"/>
           <geom quat="1 0 0 1" class="collision" mesh="vx300s_3_upper_arm"/>
-          <body name="left/upper_forearm_link" pos="0.05955 0 0.3">
+          <body name="left/upper_forearm_link" pos="0.05955 0 0.3" quat="0.836462649915187 0 0.548023936791873 0">
             <inertial pos="0.105723 0 0" quat="-0.000621631 0.704724 0.0105292 0.709403" mass="0.322228"
               diaginertia="0.00144107 0.00134228 0.000152047"/>
-            <joint name="left/elbow" class="elbow"/>
+            <joint name="left/elbow" ref="1.16" class="elbow"/>
             <geom class="visual" mesh="vx300s_4_upper_forearm"/>
             <geom class="collision" mesh="vx300s_4_upper_forearm"/>
             <body name="left/lower_forearm_link" pos="0.2 0 0">
@@ -125,10 +125,10 @@
               <joint name="left/forearm_roll" class="forearm_roll"/>
               <geom quat="0 1 0 0" class="visual" mesh="vx300s_5_lower_forearm"/>
               <geom quat="0 1 0 0" class="collision" mesh="vx300s_5_lower_forearm"/>
-              <body name="left/wrist_link" pos="0.1 0 0">
+              <body name="left/wrist_link" pos="0.1 0 0" quat="0.988771077936042 0 -0.149438132473599 0">
                 <inertial pos="0.046743 -7.6652e-06 0.010565" quat="-0.00100191 0.544586 0.0026583 0.8387"
                   mass="0.115395" diaginertia="5.45707e-05 4.63101e-05 4.32692e-05"/>
-                <joint name="left/wrist_angle" class="wrist_angle"/>
+                <joint name="left/wrist_angle" ref="-0.3" class="wrist_angle"/>
                 <geom quat="1 0 0 1" class="visual" mesh="vx300s_6_wrist"/>
                 <geom quat="1 0 0 1" class="collision" mesh="vx300s_6_wrist"/>
                 <body name="left/gripper_link" pos="0.069744 0 0">
@@ -149,10 +149,10 @@
                     <geom class="collision" pos="0 -0.0824748 -0.0095955" quat="0 0 -0.21644 -0.976296" type="mesh" mesh="d405_solid"/>
                     <camera name="wrist_cam_left" pos="0 -0.0824748 -0.0095955" mode="fixed" euler="2.70525955359 0 0"
                             focal="1.93e-3 1.93e-3" resolution="1280 720" sensorsize="3896e-6 2140e-6"/>
-                   <body name="left/left_finger_link" pos="0.0191 -0.0141637 0.0211727" quat="1 -1 -1 1">
+                   <body name="left/left_finger_link" pos="0.0275 -0.0141637 0.0211727" quat="1 -1 -1 1">
                       <inertial pos="0.0143478 -0.0284791 0.0122897" quat="0.535486 0.458766 -0.450407 0.547651"
                         mass="0.0862937" diaginertia="5.86848e-05 4.46887e-05 1.8397e-05"/>
-                      <joint name="left/left_finger" class="left_finger"/>
+                      <joint name="left/left_finger" ref="0.0084" class="left_finger"/>
                       <geom pos="0.0141637 0.0211727 0.06" class="visual" quat="1 1 1 -1" type="mesh"
                         mesh="vx300s_8_custom_finger_left"/>
                       <geom pos="0.0141637 0.0211727 0.06" class="collision" quat="1 1 1 -1" type="mesh"
@@ -162,10 +162,10 @@
                       <geom name="left/left_g2" pos="0.0182 -0.0845 0.0266" class="sphere_collision"/>
                       <site name="left/left_finger" pos="0.015 -0.06 0.02"/>
                     </body>
-                    <body name="left/right_finger_link" pos="-0.0191 -0.0141637 0.0211727" quat="1 1 1 1">
+                    <body name="left/right_finger_link" pos="-0.0275 -0.0141637 0.0211727" quat="1 1 1 1">
                       <inertial pos="0.0143711 0.0284792 0.0121421" quat="0.461317 0.537615 -0.545478 0.447894"
                         mass="0.0862932" diaginertia="5.86828e-05 4.46887e-05 1.83949e-05"/>
-                      <joint name="left/right_finger" class="right_finger"/>
+                      <joint name="left/right_finger" ref="0.0084" class="right_finger"/>
                       <geom pos="0.0141637 -0.0211727 0.0597067" class="visual" quat="1 -1 -1 -1" type="mesh"
                         mesh="vx300s_8_custom_finger_right"/>
                       <geom pos="0.0141637 -0.0211727 0.0597067" class="collision" quat="1 -1 -1 -1" type="mesh"
@@ -195,16 +195,16 @@
         <joint name="right/waist" class="waist"/>
         <geom pos="0 0 -0.003" quat="1 0 0 1" class="visual" mesh="vx300s_2_shoulder"/>
         <geom pos="0 0 -0.003" quat="1 0 0 1" mesh="vx300s_2_shoulder" class="collision"/>
-        <body name="right/upper_arm_link" pos="0 0 0.04805">
+        <body name="right/upper_arm_link" pos="0 0 0.04805" quat="0.886994922779284 0 -0.461779175541483 0">
           <inertial pos="0.0206949 4e-10 0.226459" quat="0 0.0728458 0 0.997343" mass="0.792592"
             diaginertia="0.00911338 0.008925 0.000759317"/>
-          <joint name="right/shoulder" class="shoulder"/>
+          <joint name="right/shoulder" ref="-0.96" class="shoulder"/>
           <geom quat="1 0 0 1" class="visual" mesh="vx300s_3_upper_arm"/>
           <geom quat="1 0 0 1" class="collision" mesh="vx300s_3_upper_arm"/>
-          <body name="right/upper_forearm_link" pos="0.05955 0 0.3">
+          <body name="right/upper_forearm_link" pos="0.05955 0 0.3" quat="0.836462649915187 0 0.548023936791873 0">
             <inertial pos="0.105723 0 0" quat="-0.000621631 0.704724 0.0105292 0.709403" mass="0.322228"
               diaginertia="0.00144107 0.00134228 0.000152047"/>
-            <joint name="right/elbow" class="elbow"/>
+            <joint name="right/elbow" ref="1.16" class="elbow"/>
             <geom class="visual" mesh="vx300s_4_upper_forearm"/>
             <geom class="collision" mesh="vx300s_4_upper_forearm"/>
             <body name="right/lower_forearm_link" pos="0.2 0 0">
@@ -213,10 +213,10 @@
               <joint name="right/forearm_roll" class="forearm_roll"/>
               <geom quat="0 1 0 0" class="visual" mesh="vx300s_5_lower_forearm"/>
               <geom quat="0 1 0 0" class="collision" mesh="vx300s_5_lower_forearm"/>
-              <body name="right/wrist_link" pos="0.1 0 0">
+              <body name="right/wrist_link" pos="0.1 0 0" quat="0.988771077936042 0 -0.149438132473599 0">
                 <inertial pos="0.046743 -7.6652e-06 0.010565" quat="-0.00100191 0.544586 0.0026583 0.8387"
                   mass="0.115395" diaginertia="5.45707e-05 4.63101e-05 4.32692e-05"/>
-                <joint name="right/wrist_angle" class="wrist_angle"/>
+                <joint name="right/wrist_angle" ref="-0.3" class="wrist_angle"/>
                 <geom quat="1 0 0 1" class="visual" mesh="vx300s_6_wrist"/>
                 <geom quat="1 0 0 1" class="collision" mesh="vx300s_6_wrist"/>
                 <body name="right/gripper_link" pos="0.069744 0 0">
@@ -237,10 +237,10 @@
                     <geom class="collision" pos="0 -0.0824748 -0.0095955" quat="0 0 -0.21644 -0.976296" type="mesh" mesh="d405_solid"/>
                     <camera name="wrist_cam_right" pos="0 -0.0824748 -0.0095955" mode="fixed" euler="2.70525955359 0 0"
                             focal="1.93e-3 1.93e-3" resolution="1280 720" sensorsize="3896e-6 2140e-6"/>
-                    <body name="right/left_finger_link" pos="0.0191 -0.0141637 0.0211727" quat="1 -1 -1 1">
+                    <body name="right/left_finger_link" pos="0.0275 -0.0141637 0.0211727" quat="1 -1 -1 1">
                       <inertial pos="0.0143478 -0.0284791 0.0122897" quat="0.535486 0.458766 -0.450407 0.547651"
                         mass="0.0862937" diaginertia="5.86848e-05 4.46887e-05 1.8397e-05"/>
-                      <joint name="right/left_finger" class="left_finger"/>
+                      <joint name="right/left_finger" ref="0.0084" class="left_finger"/>
                       <geom pos="0.0141637 0.0211727 0.06" class="visual" quat="1 1 1 -1" type="mesh"
                         mesh="vx300s_8_custom_finger_left"/>
                       <geom pos="0.0141637 0.0211727 0.06" class="collision" quat="1 1 1 -1" type="mesh"
@@ -250,10 +250,10 @@
                       <geom name="right/left_g2" pos="0.0182 -0.0845 0.0266" class="sphere_collision"/>
                       <site name="right/left_finger" pos="0.015 -0.06 0.02"/>
                     </body>
-                    <body name="right/right_finger_link" pos="-0.0191 -0.0141637 0.0211727" quat="1 1 1 1">
+                    <body name="right/right_finger_link" pos="-0.0275 -0.0141637 0.0211727" quat="1 1 1 1">
                       <inertial pos="0.0143711 0.0284792 0.0121421" quat="0.461317 0.537615 -0.545478 0.447894"
                         mass="0.0862932" diaginertia="5.86828e-05 4.46887e-05 1.83949e-05"/>
-                      <joint name="right/right_finger" class="right_finger"/>
+                      <joint name="right/right_finger" ref="0.0084" class="right_finger"/>
                       <geom pos="0.0141637 -0.0211727 0.0597067" class="visual" quat="1 -1 -1 -1" type="mesh"
                         mesh="vx300s_8_custom_finger_right"/>
                       <geom pos="0.0141637 -0.0211727 0.0597067" class="collision" quat="1 -1 -1 -1" type="mesh"
