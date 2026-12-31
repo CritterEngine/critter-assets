@@ -154,6 +154,8 @@
                   <geom class="visual" mesh="link_wrist_v"/>
                   <geom class="collision" mesh="link_wrist" mass="0.543658"/>
                   <body name="link_gripper" pos="0 0.0060384 0.10911" gravcomp="1">
+                    <!-- Distal pad contact frame for the closing arc. Keep the original gripper TCP. -->
+                    <site name="grasp_site" pos="0 0 0.16" size="0.005" rgba="0 1 0 1" group="4"/>
                     <site name="gripper" pos="0 0 0.13" group="5"/>
                     <inertial pos="-3.20302e-05 0.000371384 0.0387883" quat="0.997934 0.0574504 -0.0278948 -0.00699571" mass="0.41474" diaginertia="0.000327698 0.000308611 0.000272392"/>
                     <joint name="joint_gripper" axis="0 0 1" range="-4.49 1.35"/>
